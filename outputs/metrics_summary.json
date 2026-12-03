@@ -1,0 +1,27 @@
+{
+  "cord19_papers_analyzed": 6000,
+  "cord19_median_r0": 2.0,
+  "cord19_median_incubation_days": 5.5,
+  "best_ml_model": "Gradient Boosting",
+  "ml_metrics": {
+    "Ridge Regression": {
+      "MAE": 271.93,
+      "RMSE": 350.23,
+      "MAPE_%": 39.0,
+      "R2": 0.8033
+    },
+    "Random Forest": {
+      "MAE": 148.85,
+      "RMSE": 228.27,
+      "MAPE_%": 14.76,
+      "R2": 0.9164
+    },
+    "Gradient Boosting": {
+      "MAE": 148.62,
+      "RMSE": 220.51,
+      "MAPE_%": 14.29,
+      "R2": 0.922
+    }
+  },
+  "empirical_nyc_hosp_ratio": 0.0703
+}
